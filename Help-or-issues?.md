@@ -16,14 +16,14 @@
 - [How do I import a exclusion list?](https://github.com/wanhose/cookie-dialog-monster/wiki/How-do-I-import-a-exclusion-list%3F)
 - [How do I remove a exclusion from my exclusion list?](https://github.com/wanhose/cookie-dialog-monster/wiki/How-do-I-remove-a-exclusion-from-my-exclusion-list%3F)
 - [How do I report a broken site?](https://github.com/wanhose/cookie-dialog-monster/wiki/How-do-I-report-a-broken-site%3F)
-- [How do I submit a non-site-related issue?](https://github.com/wanhose/cookie-dialog-monster/wiki/How+do+I+submit+a+non-site-related+issue%3F.-)
+- [How do I submit a non-site-related issue?](https://github.com/wanhose/cookie-dialog-monster/wiki/How-do-I-submit-a-non%E2%80%90site%E2%80%90related-issue%3F)
 
 ### Guides
 
-- [Step-by-step installation guide for advanced users and non-listed browsers](https://github.com/wanhose/cookie-dialog-monster/wiki/Step-by-step+installation+guide+for+advanced+users+and+non-listed+browsers.-)
-- [Step-by-step installation guide for developers](https://github.com/wanhose/cookie-dialog-monster/wiki/Step-by-step+installation+guide+for+developers.-)
-- [Step-by-step installation guide for Mozilla Firefox](https://github.com/wanhose/cookie-dialog-monster/wiki/Step-by-step+installation+guide+for+Mozilla+Firefox.-)
-- [Step-by-step installation guide for Mozilla Firefox Mobile](https://github.com/wanhose/cookie-dialog-monster/wiki/Step-by-step+installation+guide+for+Mozilla+Firefox+Mobile.-)
+- [Step-by-step installation guide for advanced users and non-listed browsers](https://github.com/wanhose/cookie-dialog-monster/wiki/Step%E2%80%90by%E2%80%90step-installation-guide-for-advanced-users-and-non%E2%80%90listed-browsers)
+- [Step-by-step installation guide for developers](https://github.com/wanhose/cookie-dialog-monster/wiki/Step%E2%80%90by%E2%80%90step-installation-guide-for-developers)
+- [Step-by-step installation guide for Mozilla Firefox](https://github.com/wanhose/cookie-dialog-monster/wiki/Step%E2%80%90by%E2%80%90step-installation-guide-for-Mozilla-Firefox)
+- [Step-by-step installation guide for Mozilla Firefox Mobile](https://github.com/wanhose/cookie-dialog-monster/wiki/Step%E2%80%90by%E2%80%90step-installation-guide-for-Mozilla-Firefox-Mobile)
 
 ### Resources
 
