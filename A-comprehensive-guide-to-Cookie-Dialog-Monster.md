@@ -27,4 +27,4 @@ If a website does not function properly with the extension active, users can rep
 
 ## User feedback
 
-Before leaving a negative review, we encourage you to [open an issue](https://git.wanhose.dev/wanhose/cookie-dialog-monster/issues/new) or [contact our team](mailto:hello@wanhose.dev) directly. We are committed to addressing your concerns and appreciate your assistance in helping us enhance the extension.
+Before leaving a negative review, please note that this extension is no longer supported. We appreciate your past interest and understanding.
