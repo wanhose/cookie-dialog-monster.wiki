@@ -1,6 +1,6 @@
 ## Step 1
 
-Start by downloading the latest zip file [from here](https://www.cookie-dialog-monster.com/releases/latest.zip).
+Start by downloading the latest zip file [from here](https://github.com/wanhose/cookie-dialog-monster/blob/main/packages/web/src/releases/chromium/latest.xpi).
 
 ## Step 2
 
