@@ -1,6 +1,6 @@
 ## Step 1
 
-Start by downloading the latest `.xpi` file [from here](https://www.cookie-dialog-monster.com/releases/latest.xpi).
+Start by downloading the latest `.xpi` file [from here](https://github.com/wanhose/cookie-dialog-monster/blob/main/packages/web/src/releases/mozilla/latest.xpi).
 
 ## Step 2
 
