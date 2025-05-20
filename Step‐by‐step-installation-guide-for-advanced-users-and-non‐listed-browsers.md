@@ -1,6 +1,6 @@
 ## Step 1
 
-Start by downloading the latest zip file [from here](https://github.com/wanhose/cookie-dialog-monster/blob/main/packages/web/src/releases/chromium/latest.xpi).
+Start by downloading the latest zip file [from here](https://github.com/wanhose/cookie-dialog-monster/blob/main/packages/web/src/releases/chromium/latest.zip).
 
 ## Step 2
 
