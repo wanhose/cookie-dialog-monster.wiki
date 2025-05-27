@@ -20,7 +20,7 @@
 
 ### Guides
 
-- [Step-by-step installation guide for advanced users and non-listed browsers](https://github.com/wanhose/cookie-dialog-monster/wiki/Step%E2%80%90by%E2%80%90step-installation-guide-for-advanced-users-and-non%E2%80%90listed-browsers)
+- [Step-by-step installation guide for Chromium-based browsers](https://github.com/wanhose/cookie-dialog-monster/wiki/Step%E2%80%90by%E2%80%90step-installation-guide-for-Chromium%E2%80%90based-browsers)
 - [Step-by-step installation guide for developers](https://github.com/wanhose/cookie-dialog-monster/wiki/Step%E2%80%90by%E2%80%90step-installation-guide-for-developers)
 - [Step-by-step installation guide for Mozilla Firefox](https://github.com/wanhose/cookie-dialog-monster/wiki/Step%E2%80%90by%E2%80%90step-installation-guide-for-Mozilla-Firefox)
 - [Step-by-step installation guide for Mozilla Firefox Mobile](https://github.com/wanhose/cookie-dialog-monster/wiki/Step%E2%80%90by%E2%80%90step-installation-guide-for-Mozilla-Firefox-Mobile)
