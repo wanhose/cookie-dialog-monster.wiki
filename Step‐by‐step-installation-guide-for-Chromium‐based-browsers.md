@@ -8,11 +8,7 @@ Extract the downloaded zip file to a location on your local machine.
 
 ## Step 3
 
-Open your browser's extensions page:
-
-   - For Chrome, navigate to [chrome://extensions](chrome://extensions)
-   - For Firefox, navigate to [about:addons](about:addons)
-   - For Edge, navigate to [edge://extensions](edge://extensions)
+Navigate to [chrome://extensions](chrome://extensions), or to the extension manager route of your browser.
 
 ## Step 4
 
